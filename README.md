@@ -33,27 +33,27 @@ Total: **47,704** lines of code across **205** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v2.75.0` (2026-11-13)
-- **Last commit**: 2026-11-28
+- **Last commit**: 2026-12-03
 - **Assets in release**: 26
 
 ## Popularity
 
-- **Stars**: 730 · **Forks**: 19 · **Open issues**: 17 · **Contributors**: 5
+- **Stars**: 733 · **Forks**: 19 · **Open issues**: 17 · **Contributors**: 5
 
 ## Totals (cumulative)
 
-- **Releases**: 143 · **Merged PRs**: 9 · **Open PRs**: 0 · **Closed issues**: 17 · **Open issues**: 0 · **Commits**: 6575
+- **Releases**: 143 · **Merged PRs**: 9 · **Open PRs**: 0 · **Closed issues**: 17 · **Open issues**: 0 · **Commits**: 6577
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-03 | 1 | 0 | 0 | 0 | 0 | 27 |
-| last60d | 2026-10-04 | 2 | 0 | 0 | 1 | 0 | 104 |
-| 90d | 2026-09-04 | 3 | 0 | 0 | 1 | 0 | 162 |
-| last180d | 2026-06-06 | 4 | 1 | 0 | 2 | 0 | 315 |
-| 360d | 2025-12-08 | 14 | 1 | 0 | 3 | 0 | 1199 |
-| last720d | 2024-12-13 | 22 | 2 | 0 | 4 | 0 | 1694 |
+| 30d | 2026-11-04 | 1 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-05 | 2 | 0 | 0 | 1 | 0 | 0 |
+| 90d | 2026-09-05 | 3 | 0 | 0 | 1 | 0 | 0 |
+| last180d | 2026-06-07 | 4 | 1 | 0 | 2 | 0 | 0 |
+| 360d | 2025-12-09 | 14 | 1 | 0 | 3 | 0 | 0 |
+| last720d | 2024-12-14 | 22 | 2 | 0 | 4 | 0 | 1696 |
 
 ## Release assets
 
@@ -95,4 +95,4 @@ Install metadata for orbiton lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261203.yml` · 2026-12-03T00:34:42Z._
+_Snapshot: `data/card/261204.yml` · 2026-12-04T02:54:35Z._
