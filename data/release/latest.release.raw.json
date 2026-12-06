@@ -355,7 +355,7 @@
       "state": "uploaded",
       "size": 4965352,
       "digest": "sha256:05087862e32952c8daca4ff4450bd3089afe7e459d47cacbfae273823c9d2b36",
-      "download_count": 11,
+      "download_count": 12,
       "created_at": "2026-11-13T12:15:17Z",
       "updated_at": "2026-11-13T12:15:19Z",
       "browser_download_url": "https://github.com/xyproto/orbiton/releases/download/v2.75.0/orbiton-2.75.0-linux_armv7_static.tar.xz"
@@ -427,7 +427,7 @@
       "state": "uploaded",
       "size": 5591920,
       "digest": "sha256:bcd55d36c49461a592863c58ca77f13315737fbb60cc4fc69607f0bf15ca7ad4",
-      "download_count": 171,
+      "download_count": 178,
       "created_at": "2026-11-13T12:15:19Z",
       "updated_at": "2026-11-13T12:15:20Z",
       "browser_download_url": "https://github.com/xyproto/orbiton/releases/download/v2.75.0/orbiton-2.75.0-linux_x86_64_static.tar.xz"
@@ -535,7 +535,7 @@
       "state": "uploaded",
       "size": 6300119,
       "digest": "sha256:27f5a91063f8972dacbed72f292f3670456e3a6dc02e2a7beff7b7830690deb6",
-      "download_count": 7,
+      "download_count": 8,
       "created_at": "2026-11-13T12:15:40Z",
       "updated_at": "2026-11-13T12:15:41Z",
       "browser_download_url": "https://github.com/xyproto/orbiton/releases/download/v2.75.0/orbiton-2.75.0-netbsd_aarch64_static.tar.gz"
@@ -607,7 +607,7 @@
       "state": "uploaded",
       "size": 6666932,
       "digest": "sha256:9f764b0fc691465f41cfd404e90fc0056de1b96002a98dfbd27f34f857ff69ff",
-      "download_count": 7,
+      "download_count": 8,
       "created_at": "2026-11-13T12:15:39Z",
       "updated_at": "2026-11-13T12:15:40Z",
       "browser_download_url": "https://github.com/xyproto/orbiton/releases/download/v2.75.0/orbiton-2.75.0-netbsd_armv7_static.tar.gz"
@@ -643,7 +643,7 @@
       "state": "uploaded",
       "size": 6683916,
       "digest": "sha256:85235abf3d780fd1ecec0e52cc8caf40544473a44193314c65e6d6477614b9a9",
-      "download_count": 7,
+      "download_count": 8,
       "created_at": "2026-11-13T12:15:41Z",
       "updated_at": "2026-11-13T12:15:42Z",
       "browser_download_url": "https://github.com/xyproto/orbiton/releases/download/v2.75.0/orbiton-2.75.0-netbsd_i386_static.tar.gz"
@@ -787,7 +787,7 @@
       "state": "uploaded",
       "size": 6676597,
       "digest": "sha256:6e5918b3b2e913c0a718ce2cacbbae1c57556d6f4c5be8d6cdff3741ac294f58",
-      "download_count": 7,
+      "download_count": 8,
       "created_at": "2026-11-13T12:15:34Z",
       "updated_at": "2026-11-13T12:15:35Z",
       "browser_download_url": "https://github.com/xyproto/orbiton/releases/download/v2.75.0/orbiton-2.75.0-openbsd_armv7_static.tar.gz"
