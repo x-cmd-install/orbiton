@@ -14,11 +14,11 @@ x install orbiton
 
 ## Code insight
 
-Total: **47,727** lines of code across **205** files in the top 5 languages.
+Total: **47,752** lines of code across **205** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 45,974 | 6,036 | 4,990 | 191 |
+| Go | 45,999 | 6,037 | 4,977 | 191 |
 | Cpp | 606 | 133 | 81 | 2 |
 | Python | 322 | 36 | 81 | 1 |
 | Sh | 214 | 40 | 41 | 10 |
@@ -32,8 +32,8 @@ Total: **47,727** lines of code across **205** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `v2.75.0` (2026-11-13)
-- **Last commit**: 2026-12-05
+- **Latest**: `v2.75.1` (2026-12-09)
+- **Last commit**: 2026-12-09
 - **Assets in release**: 26
 
 ## Popularity
@@ -42,49 +42,49 @@ Total: **47,727** lines of code across **205** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 143 · **Merged PRs**: 9 · **Open PRs**: 0 · **Closed issues**: 17 · **Open issues**: 0 · **Commits**: 6578
+- **Releases**: 144 · **Merged PRs**: 9 · **Open PRs**: 0 · **Closed issues**: 17 · **Open issues**: 0 · **Commits**: 6592
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-08 | 1 | 0 | 0 | 0 | 0 | 22 |
-| last60d | 2026-10-09 | 2 | 0 | 0 | 1 | 0 | 71 |
-| 90d | 2026-09-09 | 3 | 0 | 0 | 1 | 0 | 158 |
-| last180d | 2026-06-11 | 4 | 1 | 0 | 2 | 0 | 299 |
-| 360d | 2025-12-13 | 14 | 1 | 0 | 3 | 0 | 1192 |
-| last720d | 2024-12-18 | 21 | 2 | 0 | 4 | 0 | 1692 |
+| 30d | 2026-11-09 | 2 | 0 | 0 | 0 | 0 | 36 |
+| last60d | 2026-10-10 | 2 | 0 | 0 | 1 | 0 | 85 |
+| 90d | 2026-09-10 | 4 | 0 | 0 | 1 | 0 | 172 |
+| last180d | 2026-06-12 | 5 | 1 | 0 | 2 | 0 | 313 |
+| 360d | 2025-12-14 | 15 | 1 | 0 | 3 | 0 | 1206 |
+| last720d | 2024-12-19 | 22 | 2 | 0 | 4 | 0 | 1701 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [orbiton-2.75.0-freebsd_aarch64_static.tar.gz](https://github.com/xyproto/orbiton/releases/download/v2.75.0/orbiton-2.75.0-freebsd_aarch64_static.tar.gz) | 6.0 MiB | `native/linux/arm64` |
-| [orbiton-2.75.0-freebsd_armv6_static.tar.gz](https://github.com/xyproto/orbiton/releases/download/v2.75.0/orbiton-2.75.0-freebsd_armv6_static.tar.gz) | 6.4 MiB | `native/linux/arm` |
-| [orbiton-2.75.0-freebsd_armv7_static.tar.gz](https://github.com/xyproto/orbiton/releases/download/v2.75.0/orbiton-2.75.0-freebsd_armv7_static.tar.gz) | 6.4 MiB | `native/linux/arm` |
-| [orbiton-2.75.0-freebsd_i386_static.tar.gz](https://github.com/xyproto/orbiton/releases/download/v2.75.0/orbiton-2.75.0-freebsd_i386_static.tar.gz) | 6.4 MiB | `native/linux/x86` |
-| [orbiton-2.75.0-freebsd_riscv64_static.tar.gz](https://github.com/xyproto/orbiton/releases/download/v2.75.0/orbiton-2.75.0-freebsd_riscv64_static.tar.gz) | 6.3 MiB | `native/linux/riscv64` |
-| [orbiton-2.75.0-freebsd_x86_64_static.tar.gz](https://github.com/xyproto/orbiton/releases/download/v2.75.0/orbiton-2.75.0-freebsd_x86_64_static.tar.gz) | 6.6 MiB | `native/linux/x64` |
-| [orbiton-2.75.0-linux_aarch64_static.tar.xz](https://github.com/xyproto/orbiton/releases/download/v2.75.0/orbiton-2.75.0-linux_aarch64_static.tar.xz) | 4.6 MiB | `native/linux/arm64` |
-| [orbiton-2.75.0-linux_armv6_static.tar.xz](https://github.com/xyproto/orbiton/releases/download/v2.75.0/orbiton-2.75.0-linux_armv6_static.tar.xz) | 4.7 MiB | `native/linux/arm` |
-| [orbiton-2.75.0-linux_armv7_static.tar.xz](https://github.com/xyproto/orbiton/releases/download/v2.75.0/orbiton-2.75.0-linux_armv7_static.tar.xz) | 4.7 MiB | `native/linux/arm` |
-| [orbiton-2.75.0-linux_riscv64_static.tar.xz](https://github.com/xyproto/orbiton/releases/download/v2.75.0/orbiton-2.75.0-linux_riscv64_static.tar.xz) | 5.1 MiB | `native/linux/riscv64` |
-| [orbiton-2.75.0-linux_x86_64_static.tar.xz](https://github.com/xyproto/orbiton/releases/download/v2.75.0/orbiton-2.75.0-linux_x86_64_static.tar.xz) | 5.3 MiB | `native/linux/x64` |
-| [orbiton-2.75.0-macos_aarch64_static.tar.gz](https://github.com/xyproto/orbiton/releases/download/v2.75.0/orbiton-2.75.0-macos_aarch64_static.tar.gz) | 6.3 MiB | `native/darwin/arm64` |
-| [orbiton-2.75.0-macos_x86_64_static.tar.gz](https://github.com/xyproto/orbiton/releases/download/v2.75.0/orbiton-2.75.0-macos_x86_64_static.tar.gz) | 6.8 MiB | `native/darwin/x64` |
-| [orbiton-2.75.0-netbsd_aarch64_static.tar.gz](https://github.com/xyproto/orbiton/releases/download/v2.75.0/orbiton-2.75.0-netbsd_aarch64_static.tar.gz) | 6.0 MiB | `native/linux/arm64` |
-| [orbiton-2.75.0-netbsd_armv6_static.tar.gz](https://github.com/xyproto/orbiton/releases/download/v2.75.0/orbiton-2.75.0-netbsd_armv6_static.tar.gz) | 6.4 MiB | `native/linux/arm` |
-| [orbiton-2.75.0-netbsd_armv7_static.tar.gz](https://github.com/xyproto/orbiton/releases/download/v2.75.0/orbiton-2.75.0-netbsd_armv7_static.tar.gz) | 6.4 MiB | `native/linux/arm` |
-| [orbiton-2.75.0-netbsd_i386_static.tar.gz](https://github.com/xyproto/orbiton/releases/download/v2.75.0/orbiton-2.75.0-netbsd_i386_static.tar.gz) | 6.4 MiB | `native/linux/x86` |
-| [orbiton-2.75.0-netbsd_x86_64_static.tar.gz](https://github.com/xyproto/orbiton/releases/download/v2.75.0/orbiton-2.75.0-netbsd_x86_64_static.tar.gz) | 6.6 MiB | `native/linux/x64` |
-| [orbiton-2.75.0-openbsd_aarch64_static.tar.gz](https://github.com/xyproto/orbiton/releases/download/v2.75.0/orbiton-2.75.0-openbsd_aarch64_static.tar.gz) | 6.0 MiB | `native/linux/arm64` |
-| [orbiton-2.75.0-openbsd_armv6_static.tar.gz](https://github.com/xyproto/orbiton/releases/download/v2.75.0/orbiton-2.75.0-openbsd_armv6_static.tar.gz) | 6.4 MiB | `native/linux/arm` |
-| [orbiton-2.75.0-openbsd_armv7_static.tar.gz](https://github.com/xyproto/orbiton/releases/download/v2.75.0/orbiton-2.75.0-openbsd_armv7_static.tar.gz) | 6.4 MiB | `native/linux/arm` |
-| [orbiton-2.75.0-openbsd_i386_static.tar.gz](https://github.com/xyproto/orbiton/releases/download/v2.75.0/orbiton-2.75.0-openbsd_i386_static.tar.gz) | 6.4 MiB | `native/linux/x86` |
-| [orbiton-2.75.0-openbsd_riscv64_static.tar.gz](https://github.com/xyproto/orbiton/releases/download/v2.75.0/orbiton-2.75.0-openbsd_riscv64_static.tar.gz) | 6.3 MiB | `native/linux/riscv64` |
-| [orbiton-2.75.0-openbsd_x86_64_static.tar.gz](https://github.com/xyproto/orbiton/releases/download/v2.75.0/orbiton-2.75.0-openbsd_x86_64_static.tar.gz) | 6.6 MiB | `native/linux/x64` |
-| [orbiton-2.75.0-windows_aarch64_static.zip](https://github.com/xyproto/orbiton/releases/download/v2.75.0/orbiton-2.75.0-windows_aarch64_static.zip) | 6.1 MiB | `native/win/arm64` |
-| [orbiton-2.75.0-windows_x86_64_static.zip](https://github.com/xyproto/orbiton/releases/download/v2.75.0/orbiton-2.75.0-windows_x86_64_static.zip) | 6.8 MiB | `native/win/x64` |
+| [orbiton-2.75.1-freebsd_aarch64_static.tar.gz](https://github.com/xyproto/orbiton/releases/download/v2.75.1/orbiton-2.75.1-freebsd_aarch64_static.tar.gz) | 6.2 MiB | `native/linux/arm64` |
+| [orbiton-2.75.1-freebsd_armv6_static.tar.gz](https://github.com/xyproto/orbiton/releases/download/v2.75.1/orbiton-2.75.1-freebsd_armv6_static.tar.gz) | 6.5 MiB | `native/linux/arm` |
+| [orbiton-2.75.1-freebsd_armv7_static.tar.gz](https://github.com/xyproto/orbiton/releases/download/v2.75.1/orbiton-2.75.1-freebsd_armv7_static.tar.gz) | 6.5 MiB | `native/linux/arm` |
+| [orbiton-2.75.1-freebsd_i386_static.tar.gz](https://github.com/xyproto/orbiton/releases/download/v2.75.1/orbiton-2.75.1-freebsd_i386_static.tar.gz) | 6.6 MiB | `native/linux/x86` |
+| [orbiton-2.75.1-freebsd_riscv64_static.tar.gz](https://github.com/xyproto/orbiton/releases/download/v2.75.1/orbiton-2.75.1-freebsd_riscv64_static.tar.gz) | 6.5 MiB | `native/linux/riscv64` |
+| [orbiton-2.75.1-freebsd_x86_64_static.tar.gz](https://github.com/xyproto/orbiton/releases/download/v2.75.1/orbiton-2.75.1-freebsd_x86_64_static.tar.gz) | 6.8 MiB | `native/linux/x64` |
+| [orbiton-2.75.1-linux_aarch64_static.tar.xz](https://github.com/xyproto/orbiton/releases/download/v2.75.1/orbiton-2.75.1-linux_aarch64_static.tar.xz) | 4.7 MiB | `native/linux/arm64` |
+| [orbiton-2.75.1-linux_armv6_static.tar.xz](https://github.com/xyproto/orbiton/releases/download/v2.75.1/orbiton-2.75.1-linux_armv6_static.tar.xz) | 4.9 MiB | `native/linux/arm` |
+| [orbiton-2.75.1-linux_armv7_static.tar.xz](https://github.com/xyproto/orbiton/releases/download/v2.75.1/orbiton-2.75.1-linux_armv7_static.tar.xz) | 4.9 MiB | `native/linux/arm` |
+| [orbiton-2.75.1-linux_riscv64_static.tar.xz](https://github.com/xyproto/orbiton/releases/download/v2.75.1/orbiton-2.75.1-linux_riscv64_static.tar.xz) | 5.2 MiB | `native/linux/riscv64` |
+| [orbiton-2.75.1-linux_x86_64_static.tar.xz](https://github.com/xyproto/orbiton/releases/download/v2.75.1/orbiton-2.75.1-linux_x86_64_static.tar.xz) | 5.5 MiB | `native/linux/x64` |
+| [orbiton-2.75.1-macos_aarch64_static.tar.gz](https://github.com/xyproto/orbiton/releases/download/v2.75.1/orbiton-2.75.1-macos_aarch64_static.tar.gz) | 6.4 MiB | `native/darwin/arm64` |
+| [orbiton-2.75.1-macos_x86_64_static.tar.gz](https://github.com/xyproto/orbiton/releases/download/v2.75.1/orbiton-2.75.1-macos_x86_64_static.tar.gz) | 7.0 MiB | `native/darwin/x64` |
+| [orbiton-2.75.1-netbsd_aarch64_static.tar.gz](https://github.com/xyproto/orbiton/releases/download/v2.75.1/orbiton-2.75.1-netbsd_aarch64_static.tar.gz) | 6.2 MiB | `native/linux/arm64` |
+| [orbiton-2.75.1-netbsd_armv6_static.tar.gz](https://github.com/xyproto/orbiton/releases/download/v2.75.1/orbiton-2.75.1-netbsd_armv6_static.tar.gz) | 6.5 MiB | `native/linux/arm` |
+| [orbiton-2.75.1-netbsd_armv7_static.tar.gz](https://github.com/xyproto/orbiton/releases/download/v2.75.1/orbiton-2.75.1-netbsd_armv7_static.tar.gz) | 6.5 MiB | `native/linux/arm` |
+| [orbiton-2.75.1-netbsd_i386_static.tar.gz](https://github.com/xyproto/orbiton/releases/download/v2.75.1/orbiton-2.75.1-netbsd_i386_static.tar.gz) | 6.6 MiB | `native/linux/x86` |
+| [orbiton-2.75.1-netbsd_x86_64_static.tar.gz](https://github.com/xyproto/orbiton/releases/download/v2.75.1/orbiton-2.75.1-netbsd_x86_64_static.tar.gz) | 6.8 MiB | `native/linux/x64` |
+| [orbiton-2.75.1-openbsd_aarch64_static.tar.gz](https://github.com/xyproto/orbiton/releases/download/v2.75.1/orbiton-2.75.1-openbsd_aarch64_static.tar.gz) | 6.2 MiB | `native/linux/arm64` |
+| [orbiton-2.75.1-openbsd_armv6_static.tar.gz](https://github.com/xyproto/orbiton/releases/download/v2.75.1/orbiton-2.75.1-openbsd_armv6_static.tar.gz) | 6.5 MiB | `native/linux/arm` |
+| [orbiton-2.75.1-openbsd_armv7_static.tar.gz](https://github.com/xyproto/orbiton/releases/download/v2.75.1/orbiton-2.75.1-openbsd_armv7_static.tar.gz) | 6.5 MiB | `native/linux/arm` |
+| [orbiton-2.75.1-openbsd_i386_static.tar.gz](https://github.com/xyproto/orbiton/releases/download/v2.75.1/orbiton-2.75.1-openbsd_i386_static.tar.gz) | 6.6 MiB | `native/linux/x86` |
+| [orbiton-2.75.1-openbsd_riscv64_static.tar.gz](https://github.com/xyproto/orbiton/releases/download/v2.75.1/orbiton-2.75.1-openbsd_riscv64_static.tar.gz) | 6.5 MiB | `native/linux/riscv64` |
+| [orbiton-2.75.1-openbsd_x86_64_static.tar.gz](https://github.com/xyproto/orbiton/releases/download/v2.75.1/orbiton-2.75.1-openbsd_x86_64_static.tar.gz) | 6.8 MiB | `native/linux/x64` |
+| [orbiton-2.75.1-windows_aarch64_static.zip](https://github.com/xyproto/orbiton/releases/download/v2.75.1/orbiton-2.75.1-windows_aarch64_static.zip) | 6.3 MiB | `native/win/arm64` |
+| [orbiton-2.75.1-windows_x86_64_static.zip](https://github.com/xyproto/orbiton/releases/download/v2.75.1/orbiton-2.75.1-windows_x86_64_static.zip) | 7.0 MiB | `native/win/x64` |
 
 ## Improve this data
 
@@ -95,4 +95,4 @@ Install metadata for orbiton lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261208.yml` · 2026-12-08T13:18:06Z._
+_Snapshot: `data/card/261209.yml` · 2026-12-09T12:09:20Z._
