@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 7169137,
       "digest": "sha256:7a59cd67e1f9aee44b1f6cff91dbae4ab22a27524d7980cf7e767b2a8f1573a0",
-      "download_count": 3,
+      "download_count": 4,
       "created_at": "2026-12-09T10:18:43Z",
       "updated_at": "2026-12-09T10:18:44Z",
       "browser_download_url": "https://github.com/xyproto/orbiton/releases/download/v2.75.1/orbiton-2.75.1-freebsd_x86_64_static.tar.gz"
@@ -427,7 +427,7 @@
       "state": "uploaded",
       "size": 5745344,
       "digest": "sha256:3fe7bb1a8ef4fd5452f85c73a74a22ba1a7bd4325d9e34b931b61a5688419fd5",
-      "download_count": 19,
+      "download_count": 21,
       "created_at": "2026-12-09T10:18:35Z",
       "updated_at": "2026-12-09T10:18:37Z",
       "browser_download_url": "https://github.com/xyproto/orbiton/releases/download/v2.75.1/orbiton-2.75.1-linux_x86_64_static.tar.xz"
