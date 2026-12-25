@@ -1,10 +1,21 @@
-- repo: manjaro_unstable
+- repo: manjaro_testing
+  subrepo: extra
+  srcname: orbiton
+  binname: orbiton-nano
+  visiblename: orbiton-nano
+  version: 2.75.1
+  origversion: 2.75.1-1
+  status: newest
+  summary: Configuration-free text editor and IDE (Nano/Pico Mode)
+  licenses:
+    - BSD-3-Clause
+- repo: manjaro_testing
   subrepo: extra
   srcname: orbiton
   binname: orbiton
   visiblename: orbiton
-  version: 2.75.0
-  origversion: 2.75.0-1
+  version: 2.75.1
+  origversion: 2.75.1-1
   status: newest
   summary: Configuration-free text editor and IDE
   licenses:
@@ -12,12 +23,12 @@
 - repo: manjaro_unstable
   subrepo: extra
   srcname: orbiton
-  binname: orbiton-gtk3
-  visiblename: orbiton-gtk3
-  version: 2.75.0
-  origversion: 2.75.0-1
+  binname: orbiton
+  visiblename: orbiton
+  version: 2.75.1
+  origversion: 2.75.1-1
   status: newest
-  summary: Configuration-free text editor and IDE (GTK3/VTE3)
+  summary: Configuration-free text editor and IDE
   licenses:
     - BSD-3-Clause
 - repo: manjaro_unstable
@@ -25,10 +36,54 @@
   srcname: orbiton
   binname: orbiton-nano
   visiblename: orbiton-nano
-  version: 2.75.0
-  origversion: 2.75.0-1
+  version: 2.75.1
+  origversion: 2.75.1-1
   status: newest
   summary: Configuration-free text editor and IDE (Nano/Pico Mode)
+  licenses:
+    - BSD-3-Clause
+- repo: manjaro_stable
+  subrepo: extra
+  srcname: orbiton
+  binname: orbiton-nano
+  visiblename: orbiton-nano
+  version: 2.75.1
+  origversion: 2.75.1-1
+  status: newest
+  summary: Configuration-free text editor and IDE (Nano/Pico Mode)
+  licenses:
+    - BSD-3-Clause
+- repo: manjaro_stable
+  subrepo: extra
+  srcname: orbiton
+  binname: orbiton
+  visiblename: orbiton
+  version: 2.75.1
+  origversion: 2.75.1-1
+  status: newest
+  summary: Configuration-free text editor and IDE
+  licenses:
+    - BSD-3-Clause
+- repo: manjaro_stable
+  subrepo: extra
+  srcname: orbiton
+  binname: orbiton-gtk3
+  visiblename: orbiton-gtk3
+  version: 2.75.1
+  origversion: 2.75.1-1
+  status: newest
+  summary: Configuration-free text editor and IDE (GTK3/VTE3)
+  licenses:
+    - BSD-3-Clause
+- repo: manjaro_testing
+  subrepo: extra
+  srcname: orbiton
+  binname: orbiton-gtk3
+  visiblename: orbiton-gtk3
+  version: 2.75.1
+  origversion: 2.75.1-1
+  status: newest
+  summary: Configuration-free text editor and IDE (GTK3/VTE3)
   licenses:
     - BSD-3-Clause
 - repo: arch
@@ -36,8 +91,8 @@
   srcname: orbiton
   binname: orbiton-nano
   visiblename: orbiton-nano
-  version: 2.75.0
-  origversion: 2.75.0-1
+  version: 2.75.1
+  origversion: 2.75.1-1
   status: newest
   summary: Configuration-free text editor and IDE (Nano/Pico Mode)
   licenses:
@@ -47,8 +102,8 @@
   srcname: orbiton
   binname: orbiton-gtk3
   visiblename: orbiton-gtk3
-  version: 2.75.0
-  origversion: 2.75.0-1
+  version: 2.75.1
+  origversion: 2.75.1-1
   status: newest
   summary: Configuration-free text editor and IDE (GTK3/VTE3)
   licenses:
@@ -58,8 +113,8 @@
   srcname: orbiton
   binname: orbiton
   visiblename: orbiton
-  version: 2.75.0
-  origversion: 2.75.0-1
+  version: 2.75.1
+  origversion: 2.75.1-1
   status: newest
   summary: Configuration-free text editor and IDE
   licenses:
@@ -68,7 +123,7 @@
   srcname: editors/orbiton
   binname: orbiton
   visiblename: editors/orbiton
-  version: 2.75.0
+  version: 2.75.1
   origversion: null
   status: newest
   summary: Small, fast and limited text editor in Go
@@ -79,7 +134,7 @@
 - repo: homebrew
   srcname: orbiton
   visiblename: orbiton
-  version: 2.75.0
+  version: 2.75.1
   origversion: null
   status: newest
   summary: Fast and config-free text editor and IDE limited by VT100
@@ -94,7 +149,7 @@
   srcname: editors/orbiton
   binname: orbiton
   visiblename: orbiton
-  version: 2.75.0
+  version: 2.75.1
   origversion: null
   status: newest
   summary: Orbiton is a vt100 text editor and a simple IDE
@@ -104,68 +159,13 @@
     - BSD
   categories:
     - editors
-- repo: manjaro_stable
+- repo: manjaro_unstable
   subrepo: extra
   srcname: orbiton
   binname: orbiton-gtk3
   visiblename: orbiton-gtk3
-  version: 2.75.0
-  origversion: 2.75.0-1
-  status: newest
-  summary: Configuration-free text editor and IDE (GTK3/VTE3)
-  licenses:
-    - BSD-3-Clause
-- repo: manjaro_stable
-  subrepo: extra
-  srcname: orbiton
-  binname: orbiton-nano
-  visiblename: orbiton-nano
-  version: 2.75.0
-  origversion: 2.75.0-1
-  status: newest
-  summary: Configuration-free text editor and IDE (Nano/Pico Mode)
-  licenses:
-    - BSD-3-Clause
-- repo: manjaro_stable
-  subrepo: extra
-  srcname: orbiton
-  binname: orbiton
-  visiblename: orbiton
-  version: 2.75.0
-  origversion: 2.75.0-1
-  status: newest
-  summary: Configuration-free text editor and IDE
-  licenses:
-    - BSD-3-Clause
-- repo: manjaro_testing
-  subrepo: extra
-  srcname: orbiton
-  binname: orbiton
-  visiblename: orbiton
-  version: 2.75.0
-  origversion: 2.75.0-1
-  status: newest
-  summary: Configuration-free text editor and IDE
-  licenses:
-    - BSD-3-Clause
-- repo: manjaro_testing
-  subrepo: extra
-  srcname: orbiton
-  binname: orbiton-nano
-  visiblename: orbiton-nano
-  version: 2.75.0
-  origversion: 2.75.0-1
-  status: newest
-  summary: Configuration-free text editor and IDE (Nano/Pico Mode)
-  licenses:
-    - BSD-3-Clause
-- repo: manjaro_testing
-  subrepo: extra
-  srcname: orbiton
-  binname: orbiton-gtk3
-  visiblename: orbiton-gtk3
-  version: 2.75.0
-  origversion: 2.75.0-1
+  version: 2.75.1
+  origversion: 2.75.1-1
   status: newest
   summary: Configuration-free text editor and IDE (GTK3/VTE3)
   licenses:
@@ -230,7 +230,7 @@
   visiblename: orbiton
   version: 2.75.0
   origversion: null
-  status: newest
+  status: outdated
   summary: Config-free text editor and IDE limited to VT100
   maintainers:
     - sikmir@disroot.org
@@ -239,7 +239,7 @@
 - repo: nix_unstable
   srcname: orbiton
   visiblename: orbiton
-  version: 2.75.0
+  version: 2.75.1
   origversion: null
   status: newest
   summary: Config-free text editor and IDE limited to VT100
@@ -251,7 +251,7 @@
   srcname: orbiton
   binname: orbiton
   visiblename: orbiton
-  version: 2.75.0
+  version: 2.75.1
   origversion: null
   status: newest
   summary: Small, fast and limited text editor
