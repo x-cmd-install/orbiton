@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 4940536,
       "digest": "sha256:1a927b2fd257593a36280c17ff8f9ff53daeaf351bc210205abe52a9d4f916b6",
-      "download_count": 8,
+      "download_count": 9,
       "created_at": "2026-12-09T10:18:37Z",
       "updated_at": "2026-12-09T10:18:38Z",
       "browser_download_url": "https://github.com/xyproto/orbiton/releases/download/v2.75.1/orbiton-2.75.1-linux_aarch64_static.tar.xz"
@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 5092648,
       "digest": "sha256:302a6bdb0fecf4cca20847c750ea4e6eb3ec4eaa35ad1b3d70369a628fa56cf0",
-      "download_count": 5,
+      "download_count": 6,
       "created_at": "2026-12-09T10:18:38Z",
       "updated_at": "2026-12-09T10:18:38Z",
       "browser_download_url": "https://github.com/xyproto/orbiton/releases/download/v2.75.1/orbiton-2.75.1-linux_armv6_static.tar.xz"
@@ -355,7 +355,7 @@
       "state": "uploaded",
       "size": 5093224,
       "digest": "sha256:c446d72556683aa9f0acdfefcd9132ba4d869c8d71deb41787e39156c44671cd",
-      "download_count": 8,
+      "download_count": 9,
       "created_at": "2026-12-09T10:18:39Z",
       "updated_at": "2026-12-09T10:18:40Z",
       "browser_download_url": "https://github.com/xyproto/orbiton/releases/download/v2.75.1/orbiton-2.75.1-linux_armv7_static.tar.xz"
@@ -391,7 +391,7 @@
       "state": "uploaded",
       "size": 5445720,
       "digest": "sha256:890c3ae58d28ec0233278f46f046fd99625e1a6c3a0bbc6625eaf1dc442285a2",
-      "download_count": 5,
+      "download_count": 6,
       "created_at": "2026-12-09T10:18:38Z",
       "updated_at": "2026-12-09T10:18:39Z",
       "browser_download_url": "https://github.com/xyproto/orbiton/releases/download/v2.75.1/orbiton-2.75.1-linux_riscv64_static.tar.xz"
@@ -427,7 +427,7 @@
       "state": "uploaded",
       "size": 5745344,
       "digest": "sha256:3fe7bb1a8ef4fd5452f85c73a74a22ba1a7bd4325d9e34b931b61a5688419fd5",
-      "download_count": 65,
+      "download_count": 70,
       "created_at": "2026-12-09T10:18:35Z",
       "updated_at": "2026-12-09T10:18:37Z",
       "browser_download_url": "https://github.com/xyproto/orbiton/releases/download/v2.75.1/orbiton-2.75.1-linux_x86_64_static.tar.xz"
@@ -967,7 +967,7 @@
       "state": "uploaded",
       "size": 7340234,
       "digest": "sha256:4bc2642e089f2b276f0b411c9ac669095626f8797eea85833ecb702be4d57194",
-      "download_count": 22,
+      "download_count": 23,
       "created_at": "2026-12-09T10:18:46Z",
       "updated_at": "2026-12-09T10:18:47Z",
       "browser_download_url": "https://github.com/xyproto/orbiton/releases/download/v2.75.1/orbiton-2.75.1-windows_x86_64_static.zip"
