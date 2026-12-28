@@ -14,11 +14,11 @@ x install orbiton
 
 ## 代码洞察
 
-合计: **48,006** 行代码（覆盖前 5 种语言、共 **207** 个文件）。
+合计: **48,058** 行代码（覆盖前 5 种语言、共 **207** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| Go | 46,253 | 6,033 | 4,997 | 193 |
+| Go | 46,305 | 6,033 | 5,004 | 193 |
 | Cpp | 606 | 133 | 81 | 2 |
 | Python | 322 | 36 | 81 | 1 |
 | Sh | 214 | 40 | 41 | 10 |
@@ -33,7 +33,7 @@ x install orbiton
 ## 发布
 
 - **最新版本**: `v2.75.1` (2026-12-09)
-- **最近提交**: 2026-12-26
+- **最近提交**: 2026-12-27
 - **Release 含资产**: 26 个
 
 ## 流行度
@@ -42,18 +42,18 @@ x install orbiton
 
 ## 累计统计
 
-- **发布数**: 144 · **已合并 PR**: 9 · **开放 PR**: 0 · **已关闭 issue**: 17 · **开放 issue**: 0 · **提交数**: 6614
+- **发布数**: 144 · **已合并 PR**: 9 · **开放 PR**: 0 · **已关闭 issue**: 17 · **开放 issue**: 0 · **提交数**: 6616
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-27 | 1 | 0 | 0 | 0 | 0 | 39 |
-| last60d | 2026-10-28 | 2 | 0 | 0 | 1 | 0 | 81 |
-| 90d | 2026-09-28 | 3 | 0 | 0 | 1 | 0 | 151 |
-| last180d | 2026-06-30 | 4 | 1 | 0 | 2 | 0 | 294 |
-| 360d | 2026-01-01 | 14 | 1 | 0 | 3 | 0 | 1172 |
-| last720d | 2025-01-06 | 21 | 2 | 0 | 4 | 0 | 1707 |
+| 30d | 2026-11-28 | 1 | 0 | 0 | 0 | 0 | 41 |
+| last60d | 2026-10-29 | 2 | 0 | 0 | 0 | 0 | 83 |
+| 90d | 2026-09-29 | 3 | 0 | 0 | 1 | 0 | 153 |
+| last180d | 2026-07-01 | 4 | 1 | 0 | 2 | 0 | 296 |
+| 360d | 2026-01-02 | 14 | 1 | 0 | 3 | 0 | 1174 |
+| last720d | 2025-01-07 | 21 | 2 | 0 | 4 | 0 | 1709 |
 
 ## Release 资产
 
@@ -86,6 +86,16 @@ x install orbiton
 | [orbiton-2.75.1-windows_aarch64_static.zip](https://github.com/xyproto/orbiton/releases/download/v2.75.1/orbiton-2.75.1-windows_aarch64_static.zip) | 6.3 MiB | `native/win/arm64` |
 | [orbiton-2.75.1-windows_x86_64_static.zip](https://github.com/xyproto/orbiton/releases/download/v2.75.1/orbiton-2.75.1-windows_x86_64_static.zip) | 7.0 MiB | `native/win/x64` |
 
+## 发行版状态
+
+在 [repology.org](https://repology.org/project/orbiton) 上共有 **24** 个发行版报告此项目。**17** 个 ✅ 已是最新上游版本，**6** 个 ⚠️ 使用旧版本。
+
+| 发行版 | 版本 | 状态 |
+|--------|------|------|
+| Arch | `2.75.1` | ✅ latest |
+| Homebrew | `2.75.1` | ✅ latest |
+| Nix unstable | `2.75.1` | ✅ latest |
+
 ## 改进这些数据
 
 orbiton 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `orbiton` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -95,4 +105,4 @@ orbiton 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261227.yml` · 2026-12-27T06:36:27Z._
+_数据快照: `data/card/261228.yml` · 2026-12-28T07:28:57Z._

@@ -14,11 +14,11 @@ x install orbiton
 
 ## Code insight
 
-Total: **48,006** lines of code across **207** files in the top 5 languages.
+Total: **48,058** lines of code across **207** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 46,253 | 6,033 | 4,997 | 193 |
+| Go | 46,305 | 6,033 | 5,004 | 193 |
 | Cpp | 606 | 133 | 81 | 2 |
 | Python | 322 | 36 | 81 | 1 |
 | Sh | 214 | 40 | 41 | 10 |
@@ -33,7 +33,7 @@ Total: **48,006** lines of code across **207** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v2.75.1` (2026-12-09)
-- **Last commit**: 2026-12-26
+- **Last commit**: 2026-12-27
 - **Assets in release**: 26
 
 ## Popularity
@@ -42,18 +42,18 @@ Total: **48,006** lines of code across **207** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 144 · **Merged PRs**: 9 · **Open PRs**: 0 · **Closed issues**: 17 · **Open issues**: 0 · **Commits**: 6614
+- **Releases**: 144 · **Merged PRs**: 9 · **Open PRs**: 0 · **Closed issues**: 17 · **Open issues**: 0 · **Commits**: 6616
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-27 | 1 | 0 | 0 | 0 | 0 | 39 |
-| last60d | 2026-10-28 | 2 | 0 | 0 | 1 | 0 | 81 |
-| 90d | 2026-09-28 | 3 | 0 | 0 | 1 | 0 | 151 |
-| last180d | 2026-06-30 | 4 | 1 | 0 | 2 | 0 | 294 |
-| 360d | 2026-01-01 | 14 | 1 | 0 | 3 | 0 | 1172 |
-| last720d | 2025-01-06 | 21 | 2 | 0 | 4 | 0 | 1707 |
+| 30d | 2026-11-28 | 1 | 0 | 0 | 0 | 0 | 41 |
+| last60d | 2026-10-29 | 2 | 0 | 0 | 0 | 0 | 83 |
+| 90d | 2026-09-29 | 3 | 0 | 0 | 1 | 0 | 153 |
+| last180d | 2026-07-01 | 4 | 1 | 0 | 2 | 0 | 296 |
+| 360d | 2026-01-02 | 14 | 1 | 0 | 3 | 0 | 1174 |
+| last720d | 2025-01-07 | 21 | 2 | 0 | 4 | 0 | 1709 |
 
 ## Release assets
 
@@ -86,6 +86,16 @@ Total: **48,006** lines of code across **207** files in the top 5 languages.
 | [orbiton-2.75.1-windows_aarch64_static.zip](https://github.com/xyproto/orbiton/releases/download/v2.75.1/orbiton-2.75.1-windows_aarch64_static.zip) | 6.3 MiB | `native/win/arm64` |
 | [orbiton-2.75.1-windows_x86_64_static.zip](https://github.com/xyproto/orbiton/releases/download/v2.75.1/orbiton-2.75.1-windows_x86_64_static.zip) | 7.0 MiB | `native/win/x64` |
 
+## Distribution status
+
+Reported by **24** distros on [repology.org](https://repology.org/project/orbiton). **17** are ✅ on the latest upstream release, **6** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Arch | `2.75.1` | ✅ latest |
+| Homebrew | `2.75.1` | ✅ latest |
+| Nix unstable | `2.75.1` | ✅ latest |
+
 ## Improve this data
 
 Install metadata for orbiton lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `orbiton` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -95,4 +105,4 @@ Install metadata for orbiton lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261227.yml` · 2026-12-27T06:36:27Z._
+_Snapshot: `data/card/261228.yml` · 2026-12-28T07:28:56Z._
