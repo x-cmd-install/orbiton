@@ -14,11 +14,11 @@ x install orbiton
 
 ## Code insight
 
-Total: **48,200** lines of code across **208** files in the top 5 languages.
+Total: **48,233** lines of code across **208** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 46,447 | 6,033 | 5,013 | 194 |
+| Go | 46,480 | 6,033 | 5,012 | 194 |
 | Cpp | 606 | 133 | 81 | 2 |
 | Python | 322 | 36 | 81 | 1 |
 | Sh | 214 | 40 | 41 | 10 |
@@ -33,7 +33,7 @@ Total: **48,200** lines of code across **208** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v2.75.1` (2026-12-09)
-- **Last commit**: 2026-12-31
+- **Last commit**: 2027-01-01
 - **Assets in release**: 26
 
 ## Popularity
@@ -42,18 +42,18 @@ Total: **48,200** lines of code across **208** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 144 · **Merged PRs**: 9 · **Open PRs**: 0 · **Closed issues**: 17 · **Open issues**: 0 · **Commits**: 6621
+- **Releases**: 144 · **Merged PRs**: 9 · **Open PRs**: 0 · **Closed issues**: 17 · **Open issues**: 0 · **Commits**: 6624
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-02 | 1 | 0 | 0 | 0 | 0 | 46 |
-| last60d | 2026-11-02 | 2 | 0 | 0 | 0 | 0 | 88 |
-| 90d | 2026-10-03 | 3 | 0 | 0 | 1 | 0 | 158 |
-| last180d | 2026-07-05 | 4 | 1 | 0 | 2 | 0 | 301 |
-| 360d | 2026-01-06 | 14 | 1 | 0 | 3 | 0 | 1179 |
-| last720d | 2025-01-11 | 21 | 2 | 0 | 4 | 0 | 1706 |
+| 30d | 2026-12-03 | 1 | 0 | 0 | 0 | 0 | 49 |
+| last60d | 2026-11-03 | 2 | 0 | 0 | 0 | 0 | 91 |
+| 90d | 2026-10-04 | 3 | 0 | 0 | 1 | 0 | 161 |
+| last180d | 2026-07-06 | 4 | 1 | 0 | 2 | 0 | 304 |
+| 360d | 2026-01-07 | 14 | 1 | 0 | 3 | 0 | 1182 |
+| last720d | 2025-01-12 | 21 | 2 | 0 | 4 | 0 | 1708 |
 
 ## Release assets
 
@@ -95,4 +95,4 @@ Install metadata for orbiton lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/270101.yml` · 2027-01-01T07:51:28Z._
+_Snapshot: `data/card/270102.yml` · 2027-01-02T07:11:13Z._
